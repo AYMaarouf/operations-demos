@@ -6,3 +6,5 @@ Two browser-based portfolio demos with original code and fictional data.
 - **POS checkout** adds items to a basket, calculates totals in cents, and generates a simulated receipt.
 
 Open index.html in a browser. The demos use plain HTML, CSS, and JavaScript and require no server, credentials, or external dependencies. Refresh to reset the sample session.
+
+[Open the live demo](https://aymaarouf.github.io/operations-demos/).
